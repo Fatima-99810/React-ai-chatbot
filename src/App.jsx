@@ -49,8 +49,8 @@ function Apple() {
       ]);
       return;
     }
-    const payload = {
-      model: "llama-3.1-8b-instant",
+   const payload = {
+  model: "openai/gpt-oss-20b",
       messages: [
         {
           role: "system",
